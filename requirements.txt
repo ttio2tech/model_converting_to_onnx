@@ -1,8 +1,9 @@
 transformers==4.25.1
-onnxruntime==1.13.1
+onnxruntime==1.17.3
 onnx==1.13.0
 httpx==0.23.1
 diffusers==0.13.1
 accelerate==0.26.1
 omegaconf==2.3.0
 gradio==4.14.0
+huggingface_hub==0.25.0
